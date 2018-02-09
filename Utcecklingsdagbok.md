@@ -1,3 +1,12 @@
+# 2018-02-09
+
+## vad jag har gjort idag
+jag har idag byggt om hela layouten på sidan och fixat med min header. jag bygger in en bild i den som ska ha länkar vid sig och jag bygger på en breadcrumb path till sidan för att visa vilken sida man är på i nulägget.
+## vad har jag lärt mig/vad har varit svårt
+jag har lärt mig om breadcrumbs samt hur man hanterar floats i css och hur man anpassar bilder genom css. jag har haft svårt med min breadcrumb och ska fixa den till nästa gång.
+## vad ska jag göra till nästa gång
+nästa gång ska jag bygga klart min breadcrumb och fixa med sidan komplett. mitt största problem är headern men efter det ska allt fungera.
+
 #  2018-02-02
 
 ## vad jag har gjort idag
