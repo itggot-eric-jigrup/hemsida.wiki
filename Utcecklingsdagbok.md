@@ -1,3 +1,12 @@
+# 2018-03-16
+
+## vad har jag gjort idag
+jag har kopplat min sida till en css fil och börjat med photoshop.
+## vad har jag lärt mig/vad har varit svårt
+att göra ändringen och manuelt söka vad jag har namgivit olika saker samma var svårt, samt att börja ge dem riktiga semantics.
+## vad ska jag göra till nästa gång
+resten av det ska bli om namngivet och en ny sida som ska ha en dropdown ska göras.
+
 # 2018-02-09
 
 ## vad jag har gjort idag
