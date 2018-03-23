@@ -1,3 +1,12 @@
+# 2018-03-23
+
+## vad har jag gjort idag
+Jag har idag fixat början på den sista sidan och har kollat upp hur man ska göra en flervalls meny som jag kanske kommer använda. jag har gjort en media quarry som jag tänker utveckla så att sidan blir också anpassad till desktop.
+##vad har jag lärt mig/vad har varit svårt
+det som har varit svårt idag har varit över hur jag ska göra med photoshop samt hur jag hade tänkt att fortsätta med den sista sidan.
+## vad ska jag göra till nästa gång
+till nästa gång när vi ska vara klara ska jag ha skapat filer i photoshop med en fullständig 4 sidig hemsida som ska använda sig av en flervalls meny för datum på resor. jag ska byta namn på mina div class för att beskriva bara i code vad dem gör på sidan även om dem bara är wrapper för andra element. jag ska bli klar med allt.
+
 # 2018-03-16
 
 ## vad har jag gjort idag
